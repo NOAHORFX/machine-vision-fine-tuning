@@ -1,6 +1,6 @@
-# Machine Vision Coursework
+# Machine Vision — Model Fine-Tuning
 
-Coursework code for a machine vision module, covering model fine-tuning and experiments with pre-trained vision networks.
+Fine-tuning and evaluation experiments with pre-trained vision networks.
 
 ## Contents
 
